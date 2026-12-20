@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "last_updated": "2026-12-19T23:44:28.883821+00:00",
+  "last_updated": "2026-12-20T03:50:40.770517+00:00",
   "disclaimer": "Educational market context — not financial advice.",
   "topics": [
     "markets",
@@ -110,43 +110,43 @@
       "price": 50003.0,
       "change_pct": 1.29,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:09.705883+00:00"
+      "as_of": "2026-12-20T03:50:20.962673+00:00"
     },
     "nasdaq": {
       "price": 28118.25,
       "change_pct": 1.63,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:14.030375+00:00"
+      "as_of": "2026-12-20T03:50:25.065903+00:00"
     },
     "s&p 500": {
       "price": 7372.0,
       "change_pct": 1.53,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:16.992767+00:00"
+      "as_of": "2026-12-20T03:50:28.183978+00:00"
     },
     "crypto": {
-      "price": 47102.77,
-      "change_pct": 3.06,
+      "price": 46404.37,
+      "change_pct": -1.35,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:19.674433+00:00"
+      "as_of": "2026-12-20T03:50:30.978307+00:00"
     },
     "forex": {
       "price": 1.0669,
       "change_pct": -0.58,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:21.851550+00:00"
+      "as_of": "2026-12-20T03:50:33.672379+00:00"
     },
     "gold": {
       "price": 3677.9,
       "change_pct": -1.52,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:23.893244+00:00"
+      "as_of": "2026-12-20T03:50:35.850991+00:00"
     },
     "oil": {
       "price": 80.69,
       "change_pct": -0.27,
       "currency": "USD",
-      "as_of": "2026-12-19T23:44:26.463136+00:00"
+      "as_of": "2026-12-20T03:50:38.240481+00:00"
     }
   },
   "structures": {
@@ -250,47 +250,39 @@
       }
     },
     "crypto": {
-      "price": 46903.0,
-      "session": "NY",
+      "price": 47051.0,
+      "session": "Asia",
       "zone": "premium",
       "trend": "up",
-      "session_trend": "trading higher since the Asia session",
+      "session_trend": "trading higher since the NY session",
       "momentum": "up",
       "recent_action": "pushing higher and holding near the highs",
-      "range_pct": 86.7,
-      "prior_day_high": 46160.0,
-      "prior_day_low": 43849.0,
-      "pdh_swept": true,
+      "range_pct": 90.2,
+      "prior_day_high": 47397.0,
+      "prior_day_low": 45445.0,
+      "pdh_swept": false,
       "pdl_swept": false,
-      "today_high": 47397.0,
-      "today_low": 45445.0,
+      "today_high": 47268.0,
+      "today_low": 46844.0,
       "range_high": 47397.0,
-      "range_low": 43682.0,
-      "equilibrium": 45539.5,
+      "range_low": 43849.0,
+      "equilibrium": 45623.0,
       "sessions": {
         "Asia": [
-          47179.0,
-          45445.0
-        ],
-        "London": [
-          47265.0,
-          46795.0
-        ],
-        "NY": [
-          47397.0,
-          46609.0
+          47268.0,
+          46844.0
         ]
       }
     },
     "forex": {
-      "price": 1.06712,
+      "price": 1.06689,
       "session": "Asia",
       "zone": "discount",
       "trend": "down",
       "session_trend": "under pressure since the Asia session",
-      "momentum": "flat",
-      "recent_action": "coiling in a tight, balanced range",
-      "range_pct": 5.7,
+      "momentum": "down",
+      "recent_action": "pulling back and pressing the lows",
+      "range_pct": 3.4,
       "prior_day_high": 1.07411,
       "prior_day_low": 1.06701,
       "pdh_swept": true,
@@ -384,6 +376,6 @@
   },
   "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) up 0.14%; US 10Y yield up 0.16%; Volatility (VIX) down 14.67%.",
   "calendar": "",
-  "timing": "TIMING: 18:44 New York time — currently between killzones (typically lower-conviction, consolidation-prone).",
-  "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 12 (Extreme Fear) — a contrarian gauge of crowd positioning."
+  "timing": "TIMING: 22:50 New York time — the Asian killzone is active right now (a window when smart money commonly seeks liquidity).",
+  "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 13 (Extreme Fear) — a contrarian gauge of crowd positioning."
 }
