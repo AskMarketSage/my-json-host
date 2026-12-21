@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "last_updated": "2026-12-21T04:12:51.116516+00:00",
+  "last_updated": "2026-12-21T14:23:29.433596+00:00",
   "disclaimer": "Educational market context — not financial advice.",
   "topics": [
     "markets",
@@ -107,164 +107,196 @@
   },
   "prices": {
     "markets": {
-      "price": 49933.0,
-      "change_pct": -0.14,
+      "price": 50195.0,
+      "change_pct": 0.38,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:29.257132+00:00"
+      "as_of": "2026-12-21T14:23:08.361721+00:00"
     },
     "nasdaq": {
-      "price": 28223.0,
-      "change_pct": 0.37,
+      "price": 28217.5,
+      "change_pct": 0.35,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:33.343875+00:00"
+      "as_of": "2026-12-21T14:23:12.600767+00:00"
     },
     "s&p 500": {
-      "price": 7378.0,
-      "change_pct": 0.08,
+      "price": 7409.5,
+      "change_pct": 0.51,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:35.836615+00:00"
+      "as_of": "2026-12-21T14:23:15.629124+00:00"
     },
     "crypto": {
-      "price": 45510.87,
-      "change_pct": -1.93,
+      "price": 45155.12,
+      "change_pct": -2.69,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:39.696409+00:00"
+      "as_of": "2026-12-21T14:23:18.611837+00:00"
     },
     "forex": {
-      "price": 1.0684,
-      "change_pct": 0.12,
+      "price": 1.071,
+      "change_pct": 0.37,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:42.444615+00:00"
+      "as_of": "2026-12-21T14:23:22.011293+00:00"
     },
     "gold": {
-      "price": 3677.3,
-      "change_pct": -0.02,
+      "price": 3640.4,
+      "change_pct": -1.02,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:45.875807+00:00"
+      "as_of": "2026-12-21T14:23:24.414630+00:00"
     },
     "oil": {
-      "price": 81.21,
-      "change_pct": 0.64,
+      "price": 81.75,
+      "change_pct": 1.31,
       "currency": "USD",
-      "as_of": "2026-12-21T04:12:48.651531+00:00"
+      "as_of": "2026-12-21T14:23:26.917189+00:00"
     }
   },
   "structures": {
     "markets": {
-      "price": 49933.0,
-      "session": "Asia",
-      "zone": "equilibrium",
-      "trend": "flat",
-      "session_trend": "broadly rangebound since the Asia session",
+      "price": 50195.0,
+      "session": "NY",
+      "zone": "premium",
+      "trend": "up",
+      "session_trend": "trading higher since the Asia session",
       "momentum": "flat",
       "recent_action": "coiling in a tight, balanced range",
-      "range_pct": 69.4,
+      "range_pct": 91.7,
       "prior_day_high": 50064.0,
       "prior_day_low": 50025.0,
       "pdh_swept": true,
       "pdl_swept": true,
-      "today_high": 50103.0,
-      "today_low": 49909.0,
-      "range_high": 50245.0,
+      "today_high": 50283.0,
+      "today_low": 49897.0,
+      "range_high": 50283.0,
       "range_low": 49224.0,
-      "equilibrium": 49734.5,
+      "equilibrium": 49753.5,
       "sessions": {
         "Asia": [
           50103.0,
-          49909.0
+          49897.0
+        ],
+        "London": [
+          50193.0,
+          49972.0
+        ],
+        "NY": [
+          50283.0,
+          50158.0
         ]
       }
     },
     "nasdaq": {
-      "price": 28223.0,
-      "session": "Asia",
+      "price": 28217.5,
+      "session": "NY",
       "zone": "premium",
       "trend": "flat",
       "session_trend": "broadly rangebound since the Asia session",
-      "momentum": "up",
-      "recent_action": "pushing higher and holding near the highs",
-      "range_pct": 95.6,
+      "momentum": "down",
+      "recent_action": "pulling back and pressing the lows",
+      "range_pct": 87.2,
       "prior_day_high": 28204.5,
       "prior_day_low": 28149.75,
       "pdh_swept": true,
       "pdl_swept": true,
-      "today_high": 28262.0,
+      "today_high": 28342.25,
       "today_low": 27988.75,
-      "range_high": 28262.0,
+      "range_high": 28342.25,
       "range_low": 27371.0,
-      "equilibrium": 27816.5,
+      "equilibrium": 27856.625,
       "sessions": {
         "Asia": [
-          28262.0,
+          28294.0,
           27988.75
+        ],
+        "London": [
+          28342.25,
+          28257.25
+        ],
+        "NY": [
+          28314.0,
+          28186.75
         ]
       }
     },
     "s&p 500": {
-      "price": 7378.0,
-      "session": "Asia",
+      "price": 7409.5,
+      "session": "NY",
       "zone": "premium",
-      "trend": "flat",
-      "session_trend": "broadly rangebound since the Asia session",
-      "momentum": "up",
-      "recent_action": "pushing higher and holding near the highs",
-      "range_pct": 95.4,
+      "trend": "up",
+      "session_trend": "trading higher since the Asia session",
+      "momentum": "flat",
+      "recent_action": "coiling in a tight, balanced range",
+      "range_pct": 95.7,
       "prior_day_high": 7384.75,
       "prior_day_low": 7375.75,
       "pdh_swept": true,
       "pdl_swept": true,
-      "today_high": 7385.75,
+      "today_high": 7418.0,
       "today_low": 7354.5,
-      "range_high": 7385.75,
+      "range_high": 7418.0,
       "range_low": 7218.5,
-      "equilibrium": 7302.125,
+      "equilibrium": 7318.25,
       "sessions": {
         "Asia": [
-          7385.75,
+          7402.5,
           7354.5
+        ],
+        "London": [
+          7415.5,
+          7391.0
+        ],
+        "NY": [
+          7418.0,
+          7403.25
         ]
       }
     },
     "crypto": {
-      "price": 45676.0,
-      "session": "Asia",
+      "price": 45134.0,
+      "session": "NY",
       "zone": "discount",
-      "trend": "up",
-      "session_trend": "trading higher since the NY session",
+      "trend": "down",
+      "session_trend": "under pressure since the Asia session",
       "momentum": "down",
       "recent_action": "pulling back and pressing the lows",
-      "range_pct": 11.8,
+      "range_pct": 7.8,
       "prior_day_high": 47280.0,
       "prior_day_low": 46059.0,
       "pdh_swept": false,
       "pdl_swept": true,
       "today_high": 46912.0,
-      "today_low": 45569.0,
+      "today_low": 44943.0,
       "range_high": 47397.0,
-      "range_low": 45445.0,
-      "equilibrium": 46421.0,
+      "range_low": 44943.0,
+      "equilibrium": 46170.0,
       "sessions": {
         "Asia": [
           46912.0,
-          45569.0
+          45517.0
+        ],
+        "London": [
+          46053.0,
+          45457.0
+        ],
+        "NY": [
+          45942.0,
+          44943.0
         ]
       }
     },
     "forex": {
-      "price": 1.06838,
-      "session": "Asia",
-      "zone": "discount",
-      "trend": "flat",
-      "session_trend": "broadly rangebound since the Asia session",
+      "price": 1.07101,
+      "session": "NY",
+      "zone": "equilibrium",
+      "trend": "up",
+      "session_trend": "trading higher since the Asia session",
       "momentum": "flat",
       "recent_action": "coiling in a tight, balanced range",
-      "range_pct": 21.0,
+      "range_pct": 53.3,
       "prior_day_high": 1.07481,
       "prior_day_low": 1.06667,
       "pdh_swept": false,
       "pdl_swept": false,
-      "today_high": 1.0694,
-      "today_low": 1.06803,
+      "today_high": 1.07181,
+      "today_low": 1.06735,
       "range_high": 1.07481,
       "range_low": 1.06667,
       "equilibrium": 1.07074,
@@ -272,62 +304,86 @@
         "Asia": [
           1.0694,
           1.06803
+        ],
+        "London": [
+          1.07124,
+          1.06735
+        ],
+        "NY": [
+          1.07181,
+          1.07009
         ]
       }
     },
     "gold": {
-      "price": 3677.30005,
-      "session": "Asia",
-      "zone": "equilibrium",
+      "price": 3640.3999,
+      "session": "NY",
+      "zone": "discount",
       "trend": "down",
       "session_trend": "under pressure since the Asia session",
       "momentum": "down",
-      "recent_action": "easing off the highs",
-      "range_pct": 37.8,
+      "recent_action": "pulling back and pressing the lows",
+      "range_pct": 1.6,
       "prior_day_high": 3693.69995,
       "prior_day_low": 3682.5,
       "pdh_swept": true,
       "pdl_swept": true,
       "today_high": 3708.0,
-      "today_low": 3661.6001,
+      "today_low": 3638.8999,
       "range_high": 3731.80005,
-      "range_low": 3644.19995,
-      "equilibrium": 3688.0,
+      "range_low": 3638.8999,
+      "equilibrium": 3685.34998,
       "sessions": {
         "Asia": [
           3708.0,
           3661.6001
+        ],
+        "London": [
+          3673.69995,
+          3657.5
+        ],
+        "NY": [
+          3665.5,
+          3638.8999
         ]
       }
     },
     "oil": {
-      "price": 81.21,
-      "session": "Asia",
+      "price": 81.75,
+      "session": "NY",
       "zone": "premium",
-      "trend": "flat",
-      "session_trend": "broadly rangebound since the Asia session",
-      "momentum": "flat",
-      "recent_action": "coiling in a tight, balanced range",
-      "range_pct": 81.0,
+      "trend": "up",
+      "session_trend": "trading higher since the Asia session",
+      "momentum": "up",
+      "recent_action": "pushing higher and holding near the highs",
+      "range_pct": 96.4,
       "prior_day_high": 81.16,
       "prior_day_low": 80.94,
       "pdh_swept": true,
       "pdl_swept": true,
-      "today_high": 81.47,
-      "today_low": 80.77,
-      "range_high": 81.53,
+      "today_high": 81.82,
+      "today_low": 80.19,
+      "range_high": 81.82,
       "range_low": 79.85,
-      "equilibrium": 80.69,
+      "equilibrium": 80.835,
       "sessions": {
         "Asia": [
           81.47,
-          80.77
+          80.58
+        ],
+        "London": [
+          81.11,
+          80.19
+        ],
+        "NY": [
+          81.82,
+          80.85
         ]
       }
     }
   },
-  "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) flat 0.01%; US 10Y yield up 0.16%; Volatility (VIX) down 14.67%.",
+  "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) down 0.16%; US 10Y yield up 0.64%; Volatility (VIX) down 0.17%.",
   "calendar": "ECONOMIC CALENDAR (high-impact, upcoming): CAD GDP m/m (Wed); USD Core PCE Price Index m/m (Wed); USD Final GDP q/q (Wed); JPY BOJ Gov Ueda Speaks (Wed).",
-  "timing": "TIMING: 23:12 New York time — the Asian killzone is active right now (a window when smart money commonly seeks liquidity).",
+  "timing": "TIMING: 09:23 New York time — the New York AM killzone is active right now (a window when smart money commonly seeks liquidity).",
   "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 14 (Extreme Fear) — a contrarian gauge of crowd positioning."
 }
