@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "last_updated": "2026-12-26T00:56:21.039130+00:00",
+  "last_updated": "2026-12-26T09:28:26.567851+00:00",
   "disclaimer": "Educational market context — not financial advice.",
   "topics": [
     "markets",
@@ -110,43 +110,43 @@
       "price": 50880.0,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:03.073375+00:00"
+      "as_of": "2026-12-26T09:28:09.403876+00:00"
     },
     "nasdaq": {
       "price": 28272.5,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:06.962841+00:00"
+      "as_of": "2026-12-26T09:28:12.888927+00:00"
     },
     "s&p 500": {
       "price": 7494.25,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:09.549840+00:00"
+      "as_of": "2026-12-26T09:28:15.251310+00:00"
     },
     "crypto": {
-      "price": 49907.12,
-      "change_pct": 0.1,
+      "price": 49070.26,
+      "change_pct": -1.58,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:11.952251+00:00"
+      "as_of": "2026-12-26T09:28:17.704445+00:00"
     },
     "forex": {
       "price": 1.0704,
       "change_pct": 0.04,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:14.290285+00:00"
+      "as_of": "2026-12-26T09:28:20.065480+00:00"
     },
     "gold": {
       "price": 3646.7,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:16.313493+00:00"
+      "as_of": "2026-12-26T09:28:22.195019+00:00"
     },
     "oil": {
       "price": 80.93,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T00:56:18.583791+00:00"
+      "as_of": "2026-12-26T09:28:24.322267+00:00"
     }
   },
   "structures": {
@@ -238,27 +238,31 @@
       }
     },
     "crypto": {
-      "price": 49871.0,
-      "session": "Asia",
-      "zone": "premium",
-      "trend": "up",
-      "session_trend": "trading higher since the NY session",
-      "momentum": "up",
-      "recent_action": "grinding up off the lows",
-      "range_pct": 79.9,
+      "price": 49208.0,
+      "session": "London",
+      "zone": "equilibrium",
+      "trend": "down",
+      "session_trend": "under pressure since the Asia session",
+      "momentum": "down",
+      "recent_action": "pulling back and pressing the lows",
+      "range_pct": 62.5,
       "prior_day_high": 50633.0,
       "prior_day_low": 48182.0,
       "pdh_swept": false,
       "pdl_swept": false,
       "today_high": 50169.0,
-      "today_low": 49261.0,
+      "today_low": 48749.0,
       "range_high": 50633.0,
       "range_low": 46836.0,
       "equilibrium": 48734.5,
       "sessions": {
         "Asia": [
           50169.0,
-          49261.0
+          48915.0
+        ],
+        "London": [
+          49217.0,
+          48749.0
         ]
       }
     },
@@ -352,6 +356,6 @@
   },
   "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) flat 0.00%; US 10Y yield flat 0.00%; Volatility (VIX) flat 0.00%.",
   "calendar": "",
-  "timing": "TIMING: 19:56 New York time — currently between killzones (typically lower-conviction, consolidation-prone).",
+  "timing": "TIMING: 04:28 New York time — the London killzone is active right now (a window when smart money commonly seeks liquidity).",
   "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 15 (Extreme Fear) — a contrarian gauge of crowd positioning."
 }
