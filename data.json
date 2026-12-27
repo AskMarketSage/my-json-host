@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "last_updated": "2026-12-26T21:26:30.647920+00:00",
+  "last_updated": "2026-12-27T04:34:34.311174+00:00",
   "disclaimer": "Educational market context — not financial advice.",
   "topics": [
     "markets",
@@ -110,43 +110,43 @@
       "price": 50880.0,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:09.875142+00:00"
+      "as_of": "2026-12-27T04:34:14.355158+00:00"
     },
     "nasdaq": {
       "price": 28272.5,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:14.313660+00:00"
+      "as_of": "2026-12-27T04:34:18.145074+00:00"
     },
     "s&p 500": {
       "price": 7494.25,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:17.448760+00:00"
+      "as_of": "2026-12-27T04:34:21.419448+00:00"
     },
     "crypto": {
-      "price": 49287.46,
-      "change_pct": -1.14,
+      "price": 49177.24,
+      "change_pct": -0.24,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:20.006083+00:00"
+      "as_of": "2026-12-27T04:34:24.187937+00:00"
     },
     "forex": {
       "price": 1.0704,
       "change_pct": 0.04,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:22.863168+00:00"
+      "as_of": "2026-12-27T04:34:26.777273+00:00"
     },
     "gold": {
       "price": 3646.7,
       "change_pct": 0.0,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:25.559848+00:00"
+      "as_of": "2026-12-27T04:34:29.266896+00:00"
     },
     "oil": {
       "price": 80.63,
       "change_pct": -0.37,
       "currency": "USD",
-      "as_of": "2026-12-26T21:26:28.171526+00:00"
+      "as_of": "2026-12-27T04:34:31.811493+00:00"
     }
   },
   "structures": {
@@ -238,35 +238,27 @@
       }
     },
     "crypto": {
-      "price": 49468.0,
-      "session": "NY",
+      "price": 49263.0,
+      "session": "Asia",
       "zone": "equilibrium",
-      "trend": "flat",
-      "session_trend": "broadly rangebound since the Asia session",
-      "momentum": "flat",
-      "recent_action": "coiling in a tight, balanced range",
-      "range_pct": 69.3,
-      "prior_day_high": 50633.0,
-      "prior_day_low": 48182.0,
+      "trend": "up",
+      "session_trend": "trading higher since the NY session",
+      "momentum": "up",
+      "recent_action": "grinding up off the lows",
+      "range_pct": 44.1,
+      "prior_day_high": 50169.0,
+      "prior_day_low": 48698.0,
       "pdh_swept": false,
       "pdl_swept": false,
-      "today_high": 50169.0,
-      "today_low": 48698.0,
+      "today_high": 49466.0,
+      "today_low": 49011.0,
       "range_high": 50633.0,
-      "range_low": 46836.0,
-      "equilibrium": 48734.5,
+      "range_low": 48182.0,
+      "equilibrium": 49407.5,
       "sessions": {
         "Asia": [
-          50169.0,
-          48915.0
-        ],
-        "London": [
-          49217.0,
-          48749.0
-        ],
-        "NY": [
-          49678.0,
-          48698.0
+          49466.0,
+          49011.0
         ]
       }
     },
@@ -358,8 +350,8 @@
       }
     }
   },
-  "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) flat 0.00%; US 10Y yield flat 0.00%; Volatility (VIX) flat 0.00%.",
+  "macro": "MACRO CONTEXT (cross-asset, delayed): US Dollar Index (DXY) flat 0.06%; US 10Y yield flat 0.00%; Volatility (VIX) flat 0.00%.",
   "calendar": "",
-  "timing": "TIMING: 16:26 New York time — currently between killzones (typically lower-conviction, consolidation-prone).",
-  "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 15 (Extreme Fear) — a contrarian gauge of crowd positioning."
+  "timing": "TIMING: 23:34 New York time — the Asian killzone is active right now (a window when smart money commonly seeks liquidity).",
+  "sentiment": "SENTIMENT: the Crypto Fear & Greed Index reads 16 (Extreme Fear) — a contrarian gauge of crowd positioning."
 }
